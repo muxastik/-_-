@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.box {
+    background-color: black;
+    border: solid rgb(226, 226, 226) 3px;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 250px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    transition: 0.5s;
+}
+
+
+
+.box:hover {
+     background-color: white;
+    border: solid rgb(0, 0, 0) 3px;
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 250px;
+    color: rgb(0, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35.5px;   
+    box-shadow: 5px 5px 5px 5px gray;
+    text-shadow: 3px 3px 10px gray;
+}
